@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mobannah.github.io/progress-eg/sitemap.xml
+Sitemap: https://mobannah.github.io/progress/sitemap.xml
