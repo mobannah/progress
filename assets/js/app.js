@@ -350,6 +350,7 @@
       _subject: `فكرة مشروع جديدة — ${data.get("projectType") || "Progress"}`,
       _template: "table",
       _captcha: "false",
+      _honey: String(data.get("_honey") || ""),
       _replyto: String(data.get("email") || "").trim()
     };
 
@@ -375,7 +376,10 @@
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(payload)
       });
-      if (!response.ok) throw new Error("request failed");
+      const result = await response.json().catch(() => null);
+      if (!response.ok || (result && String(result.success).toLowerCase() === "false")) {
+        throw new Error("request failed");
+      }
       showSuccess();
     } catch (error) {
       if (statusLine) {
