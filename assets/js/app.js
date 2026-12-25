@@ -403,6 +403,7 @@
     if (preset) {
       const value =
         preset.includes("متأكد") ? "مش متأكد" :
+        preset.includes("موقع") ? "موقع إلكتروني" :
         preset.includes("متجر") ? "تطبيق ويب" :
         preset.includes("هوية") ? "هوية ومحتوى" :
         preset.includes("تسويق") ? "تسويق رقمي" :
