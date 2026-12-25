@@ -351,6 +351,7 @@
       _template: "table",
       _captcha: "false",
       _honey: String(data.get("_honey") || ""),
+      _cc: "moelbanna22@gmail.com",
       _replyto: String(data.get("email") || "").trim()
     };
 
