@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#041411">
+  <title>عيادتي — تجربة تطبيق عيادة | Progress</title>
+  <meta name="description" content="تجربة تفاعلية لنموذج تطبيق عيادة من Progress: اختار الخدمة، احجز ميعادك، وشوف تجربة المريض من أول لمسة.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="clinic.css">
+</head>
+<body class="clinic-page">
+  <div class="demo-bg" aria-hidden="true"></div>
+
+  <header class="demo-header">
+    <div class="demo-wrap demo-header-inner">
+      <a class="demo-brand" href="../../index.html" aria-label="Progress — الموقع الرئيسي">
+        <svg class="demo-brand-mark" viewBox="30 30 506 580" aria-hidden="true"><use href="../../assets/img/logo-mark.svg#mark"></use></svg>
+        <span class="demo-brand-copy" dir="ltr">
+          <strong>Progress</strong>
+          <small>APP DEVELOPMENT &amp; MARKETING</small>
+        </span>
+      </a>
+      <a class="back-link" href="../../index.html#work">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+        رجوع للموقع
+      </a>
+    </div>
+  </header>
+
+  <main class="demo-main demo-wrap">
+    <section class="demo-intro" aria-labelledby="demo-title">
+      <p class="demo-eyebrow"><span></span> نموذج تفاعلي / 01</p>
+      <h1 id="demo-title">عيادتي…<br><em>حجز أسهل.</em></h1>
+      <p class="demo-lead">اختار خدمة، شوف المواعيد المتاحة، وأكّد في أقل من دقيقة. دي تجربة المريض اللي بنبنيها للعيادات — بهوية العيادة، وبياناتها، وطريقتها.</p>
+
+      <ul class="demo-features">
+        <li>
+          <span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar"></use></svg></span>
+          <div><strong>حجز في ٣ خطوات</strong><small>من اختيار الخدمة للتأكيد، من غير أي تعقيد.</small></div>
+        </li>
+        <li>
+          <span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-bolt"></use></svg></span>
+          <div><strong>تجربة سريعة وواضحة</strong><small>كل معلومة في مكانها، والأسعار قدام المريض.</small></div>
+        </li>
+        <li>
+          <span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chat"></use></svg></span>
+          <div><strong>جاهز يشتغل كتطبيق PWA</strong><small>يتثبّت على الموبايل من المتصفح، من غير متجر.</small></div>
+        </li>
+      </ul>
+
+      <div class="demo-note">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-info"></use></svg>
+        <p>دي تجربة تجريبية للعرض فقط. الخدمات والأسعار والمواعيد افتراضية ومش بتحفظ بيانات حقيقية.</p>
+      </div>
+
+      <button class="demo-reset" type="button" id="reset-demo">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-reset"></use></svg>
+        ابدأ التجربة من الأول
+      </button>
+    </section>
+
+    <section class="demo-device" aria-label="نموذج تطبيق عيادتي">
+      <div class="device-ring device-ring--a" aria-hidden="true"></div>
+      <div class="device-ring device-ring--b" aria-hidden="true"></div>
+      <div class="device">
+        <div class="device-notch" aria-hidden="true"></div>
+        <div class="device-screen" id="device-screen">
+          <div class="device-status" aria-hidden="true">
+            <span>9:41</span>
+            <span class="device-status-icons">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 20v-4M9 20V12M14 20V8M19 20V4"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 10v4M5 10v4"/></svg>
+            </span>
+          </div>
+
+          <div class="app-head">
+            <div>
+              <span class="app-hello">أهلًا بيك، أحمد 👋</span>
+              <h2>عيادتي</h2>
+            </div>
+            <span class="app-avatar" aria-hidden="true">أ</span>
+          </div>
+
+          <div class="app-body" id="app-body">
+            <!-- ================================================== HOME -->
+            <section class="app-view is-active" data-view="home" aria-labelledby="view-home-title">
+              <h3 class="sr-only" id="view-home-title">الرئيسية</h3>
+              <div class="next-visit">
+                <span class="tiny-label">موعدك الجاي</span>
+                <strong id="next-service">تنظيف وتلميع</strong>
+                <span class="next-doctor">د. مريم حسن</span>
+                <span class="next-date" id="next-date">السبت · ١٢:٠٠ م</span>
+                <div class="next-foot">
+                  <span class="pill-light">مؤكد</span>
+                  <span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chat"></use></svg> تذكير واتساب</span>
+                </div>
+              </div>
+
+              <div class="quick-grid">
+                <button type="button" class="quick-btn" data-go="services">
+                  <span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar"></use></svg></span>
+                  احجز موعد
+                </button>
+                <button type="button" class="quick-btn" data-go="services">
+                  <span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-heart"></use></svg></span>
+                  خدماتنا
+                </button>
+                <button type="button" class="quick-btn" data-go="mine">
+                  <span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-clock"></use></svg></span>
+                  مواعيدي
+                </button>
+              </div>
+
+              <div class="section-line">
+                <h3>خدمات مميزة</h3>
+                <button type="button" data-go="services">الكل ‹</button>
+              </div>
+              <div class="service-list service-list--home" id="home-services"></div>
+              <p class="app-tip"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-spark"></use></svg> نصيحة: جرّب تحجز موعد وتشوف التجربة كاملة.</p>
+            </section>
+
+            <!-- ============================================== SERVICES -->
+            <section class="app-view" data-view="services" aria-labelledby="view-services-title">
+              <div class="view-heading">
+                <span class="tiny-label">الخطوة الأولى</span>
+                <h3 id="view-services-title">اختار الخدمة</h3>
+                <p>كل خدمة بسعرها ومدتها. اختار اللي يناسبك.</p>
+              </div>
+              <div class="service-list" id="all-services"></div>
+            </section>
+
+            <!-- ============================================== SCHEDULE -->
+            <section class="app-view" data-view="schedule" aria-labelledby="view-schedule-title">
+              <div class="schedule-head">
+                <button type="button" class="round-back" data-go="services" aria-label="رجوع للخدمات">
+                  <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-arrow"></use></svg>
+                </button>
+                <div class="schedule-progress" aria-hidden="true"><span class="on"></span><span class="on"></span><span></span></div>
+              </div>
+              <div class="view-heading">
+                <span class="tiny-label">الخطوة الثانية</span>
+                <h3 id="view-schedule-title">اختار ميعاد يناسبك</h3>
+              </div>
+              <div class="chosen-service" aria-live="polite">
+                <span class="chosen-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-spark"></use></svg></span>
+                <div><strong id="chosen-name">—</strong><small id="chosen-meta">—</small></div>
+                <span class="chosen-check" aria-hidden="true">✓</span>
+              </div>
+              <fieldset class="pick-group">
+                <legend>اليوم</legend>
+                <div class="date-row" id="date-row">
+                  <button type="button" class="date-chip" data-date="الخميس ٢٥ ديسمبر"><small>الخميس</small><strong>٢٥</strong><span>ديسمبر</span></button>
+                  <button type="button" class="date-chip" data-date="الجمعة ٢٦ ديسمبر"><small>الجمعة</small><strong>٢٦</strong><span>ديسمبر</span></button>
+                  <button type="button" class="date-chip" data-date="السبت ٢٧ ديسمبر"><small>السبت</small><strong>٢٧</strong><span>ديسمبر</span></button>
+                  <button type="button" class="date-chip" data-date="السبت ٣ يناير"><small>السبت</small><strong>٣</strong><span>يناير</span></button>
+                </div>
+              </fieldset>
+              <fieldset class="pick-group">
+                <legend>الوقت المتاح</legend>
+                <div class="time-grid" id="time-grid">
+                  <button type="button" class="time-chip" data-time="١٠:٣٠ ص">١٠:٣٠ ص</button>
+                  <button type="button" class="time-chip" data-time="١٢:٠٠ م">١٢:٠٠ م</button>
+                  <button type="button" class="time-chip" data-time="٠٥:٣٠ م">٥:٣٠ م</button>
+                </div>
+              </fieldset>
+              <button type="button" class="app-primary" id="confirm-booking" disabled>
+                <span>أكّد الموعد</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-arrow"></use></svg>
+              </button>
+              <p class="app-small-note">مش هيتخصم أي حاجة — دي تجربة تجريبية.</p>
+            </section>
+
+            <!-- ================================================ SUCCESS -->
+            <section class="app-view" data-view="success" aria-labelledby="view-success-title">
+              <div class="success-view">
+                <span class="success-orb"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span>
+                <span class="tiny-label">الخطوة الأخيرة</span>
+                <h3 id="view-success-title">جهّزنا موعدك!</h3>
+                <p>كل حاجة جاهزة. يا ترى نحب نفتكرك قبل الموعد؟ <span>التذكير على واتساب.</span></p>
+                <div class="ticket">
+                  <div><small>الخدمة</small><strong id="ticket-service">—</strong></div>
+                  <div><small>مع</small><strong>د. مريم حسن</strong></div>
+                  <div><small>اليوم</small><strong id="ticket-date">—</strong></div>
+                  <div><small>الوقت</small><strong id="ticket-time">—</strong></div>
+                </div>
+                <button type="button" class="app-primary" data-go="home"><span>تمام، رجّعني للرئيسية</span><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-arrow"></use></svg></button>
+                <button type="button" class="app-text-btn" data-go="mine">شوف مواعيدي</button>
+              </div>
+            </section>
+
+            <!-- ================================================== MINE -->
+            <section class="app-view" data-view="mine" aria-labelledby="view-mine-title">
+              <div class="view-heading">
+                <span class="tiny-label">محفوظ عندك</span>
+                <h3 id="view-mine-title">مواعيدي</h3>
+                <p>كل المواعيد التجريبية اللي حجزتها.</p>
+              </div>
+              <div class="my-visits" id="my-visits"></div>
+              <button type="button" class="app-secondary" data-go="services">احجز موعد جديد</button>
+            </section>
+          </div>
+
+          <nav class="app-nav" id="app-nav" aria-label="التنقل داخل التطبيق">
+            <button type="button" class="is-active" data-go="home" aria-label="الرئيسية">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-home"></use></svg>
+              <span>الرئيسية</span>
+            </button>
+            <button type="button" data-go="services" aria-label="الخدمات">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-heart"></use></svg>
+              <span>الخدمات</span>
+            </button>
+            <button type="button" data-go="mine" aria-label="مواعيدي">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar"></use></svg>
+              <span>مواعيدي</span>
+            </button>
+            <button type="button" class="is-muted" aria-label="حسابي — قريبًا" disabled>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-user"></use></svg>
+              <span>حسابي</span>
+            </button>
+          </nav>
+          <p class="sr-only" id="screen-announcer" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="device-caption" aria-hidden="true">
+        <span><i></i> تجربة حيّة — جرّبها بنفسك</span>
+        <span dir="ltr">Progress / Clinic PWA</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="demo-footer demo-wrap">
+    <span>© <span id="demo-year">2026</span> Progress</span>
+    <span>نموذج تجريبي من <a href="../../index.html">موقع Progress</a></span>
+  </footer>
+
+  <svg class="sr-only" aria-hidden="true" focusable="false">
+    <symbol id="ico-arrow" viewBox="0 0 24 24"><path d="M19 12H5m6 6-6-6 6-6"/></symbol>
+    <symbol id="ico-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="ico-spark" viewBox="0 0 24 24"><path d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2L12 2Z"/></symbol>
+    <symbol id="ico-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 11h18"/></symbol>
+    <symbol id="ico-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="ico-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H5l-2 2v-5.3A9 9 0 1 1 21 12Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></symbol>
+    <symbol id="ico-heart" viewBox="0 0 24 24"><path d="M20.8 5.7a5.3 5.3 0 0 0-7.5 0L12 7l-1.3-1.3a5.3 5.3 0 0 0-7.5 7.5L12 22l8.8-8.8a5.3 5.3 0 0 0 0-7.5Z"/></symbol>
+    <symbol id="ico-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></symbol>
+    <symbol id="ico-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="ico-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+    <symbol id="ico-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></symbol>
+    <symbol id="ico-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></symbol>
+  </svg>
+
+  <script src="clinic.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#041411">
+  <meta name="color-scheme" content="dark light">
+  <title>Progress — تطوير التطبيقات والتسويق الرقمي</title>
+  <meta name="description" content="Progress استوديو متكامل لتطوير التطبيقات والتسويق الرقمي. بنحوّل الفكرة لتطبيق يشتغل، ونبني نموًا مستمرًا من أول شاشة لآخر عميل.">
+  <link rel="canonical" href="https://mobannah.github.io/progress-eg/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mobannah.github.io/progress-eg/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:site_name" content="Progress">
+  <meta property="og:title" content="Progress — من الفكرة… لتطبيق يشتغل.">
+  <meta property="og:description" content="تطوير تطبيقات الجوال والويب، تسويق رقمي، وهوية بصرية — من فريق واحد.">
+  <meta property="og:image" content="https://mobannah.github.io/progress-eg/assets/img/og-progress.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Progress",
+    "alternateName": "Progress — App Development & Marketing",
+    "description": "استوديو متكامل لتطوير تطبيقات الجوال والويب، والتسويق الرقمي، والهوية البصرية.",
+    "slogan": "من الفكرة… لتطبيق يشتغل، ونمو مستمر.",
+    "knowsAbout": ["تطوير تطبيقات الجوال", "تطوير تطبيقات الويب", "التسويق الرقمي", "الهوية البصرية", "أتمتة الأعمال"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2L12 2Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 9-4 3 4 3m8-6 4 3-4 3m-2-11-4 16"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M3 11v2l4 1 2 4h2l1-3 9 4V4L9 8 3 11Z"/><path d="M7 14v4h3"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 1.5-3.3 2 2 0 0 1 1.5-3.3H18a3 3 0 0 0 3-3A9 9 0 0 0 12 3Z"/><circle cx="7.5" cy="11.5" r=".7"/><circle cx="10" cy="7.5" r=".7"/><circle cx="14.5" cy="7" r=".7"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+    <symbol id="i-growth" viewBox="0 0 24 24"><path d="m3 17 6-6 5 5 7-8"/><path d="M16 8h5v5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 11h18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H5l-2 2v-5.3A9 9 0 1 1 21 12Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.2 8 9 4.6-.8 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15 9-1.8 4.2L9 15l1.8-4.2L15 9Z"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L20 8a2.8 2.8 0 0 0-4-4L4 16v4Z"/><path d="m14 6 4 4"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M14 4c3.8-.8 6.8.2 6.8.2S21 7.2 20.2 11c-1 5.1-5.2 8-5.2 8l-4-4s2.9-4.2 8-8.2c-4 1-8.2 5.2-8.2 5.2L7 16s-2-.3-3.2-1.5C2.6 13.3 2.3 11.3 2.3 11.3l4.4-4.1c1.2-1.2 2.7-1.9 3.8-2.3 1.1-.3 2.1-.5 3.5-.9Z"/><circle cx="15.5" cy="8.5" r="1.2"/><path d="M5 19c1.5-2.8 3-4.2 5-5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.7a5.3 5.3 0 0 0-7.5 0L12 7l-1.3-1.3a5.3 5.3 0 0 0-7.5 7.5L12 22l8.8-8.8a5.3 5.3 0 0 0 0-7.5Z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r=".5"/></symbol>
+    <symbol id="i-signal" viewBox="0 0 24 24"><path d="M4 20v-4M9 20V12M14 20V8M19 20V4"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 10v4M5 10v4"/></symbol>
+  </svg>
+
+  <div class="page-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Progress — الرئيسية">
+        <svg class="brand-mark" viewBox="30 30 506 580" aria-hidden="true"><use href="assets/img/logo-mark.svg#mark"></use></svg>
+        <span class="brand-copy">
+          <span class="brand-name" dir="ltr">Progress</span>
+          <span class="brand-tag" dir="ltr">APP DEVELOPMENT &amp; MARKETING</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#services">الخدمات</a>
+        <a href="#work">أعمالنا</a>
+        <a href="#process">طريقة الشغل</a>
+        <a href="#packages">الباقات</a>
+        <a href="#faq">أسئلة شائعة</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-small btn-primary" type="button" data-open-brief>ابدأ مشروعك</button>
+        <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-controls="main-nav" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> استوديو تطبيقات وتسويق رقمي</p>
+          <h1 id="hero-title">
+            <span class="hero-line">من الفكرة…</span>
+            <span class="hero-line">لتطبيق <span class="hl">يشتغل</span>.</span>
+            <span class="hero-line hero-line-muted">ونمو مستمر.</span>
+          </h1>
+          <p class="hero-lead">
+            إحنا <strong dir="ltr">Progress</strong> — بنصمّم ونطوّر تطبيقات الجوال والويب، وبنبني حملات تسويق رقمي بتخلّي المنتج الصح يوصل للناس الصح.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large" type="button" data-open-brief>
+              احكِ لنا فكرتك
+              <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+            <a class="link-arrow" href="#work">شوف نماذج شغلنا <span aria-hidden="true">↓</span></a>
+          </div>
+          <ul class="hero-proof" aria-label="مميزات العمل معنا">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> تطبيقات iOS وAndroid</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> تسويق مبني على الداتا</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> دعم بعد الإطلاق</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" role="img" aria-label="ماكيت هاتف يعرض نموذج واجهة تطبيق عيادة: موعد قادم مع دكتورة مريم حسن، وخدمات وميعاد محفوظ.">
+          <div class="hero-orbit hero-orbit--outer" aria-hidden="true"></div>
+          <div class="hero-orbit hero-orbit--inner" aria-hidden="true"></div>
+          <div class="orbit-chip orbit-chip--one" aria-hidden="true" dir="ltr">UI / UX</div>
+          <div class="orbit-chip orbit-chip--two" aria-hidden="true" dir="ltr">Mobile App</div>
+          <div class="orbit-chip orbit-chip--three" aria-hidden="true">تسويق ذكي</div>
+
+          <div class="phone" aria-hidden="true">
+            <div class="phone-screen">
+              <div class="phone-status">
+                <span>9:41</span>
+                <span class="phone-status-icons">
+                  <svg class="icon"><use href="#i-signal"></use></svg>
+                  <svg class="icon"><use href="#i-wifi"></use></svg>
+                  <svg class="icon"><use href="#i-battery"></use></svg>
+                </span>
+              </div>
+              <div class="clinic-top">
+                <div>
+                  <span class="clinic-hello">أهلًا بيك 👋</span>
+                  <strong>عيادتي</strong>
+                </div>
+                <span class="clinic-avatar">أ</span>
+              </div>
+              <div class="clinic-next">
+                <span class="clinic-label">موعدك الجاي</span>
+                <strong class="clinic-doctor">د. مريم حسن</strong>
+                <span class="clinic-desc">تقويم أسنان · الخميس ٥:٣٠ م</span>
+                <div class="clinic-next-foot">
+                  <span class="status-pill">مؤكد</span>
+                  <span class="reminder"><svg class="icon"><use href="#i-chat"></use></svg> تذكير واتساب</span>
+                </div>
+              </div>
+              <div class="clinic-quick">
+                <div><span><svg class="icon"><use href="#i-calendar"></use></svg></span>احجز موعد</div>
+                <div><span><svg class="icon"><use href="#i-heart"></use></svg></span>خدماتنا</div>
+                <div><span><svg class="icon"><use href="#i-clock"></use></svg></span>مواعيدي</div>
+              </div>
+              <div class="clinic-list-head"><span>خدمات مميزة</span><span>الكل ‹</span></div>
+              <div class="clinic-row">
+                <span class="clinic-row-icon"><svg class="icon"><use href="#i-spark"></use></svg></span>
+                <div><strong>تنظيف وتلميع</strong><small>٤٥ دقيقة · من ٦٠٠ ج</small></div>
+                <span class="clinic-row-plus">+</span>
+              </div>
+              <div class="clinic-row">
+                <span class="clinic-row-icon"><svg class="icon"><use href="#i-spark"></use></svg></span>
+                <div><strong>كشف وتشخيص</strong><small>٢٠ دقيقة · من ٢٥٠ ج</small></div>
+                <span class="clinic-row-plus">+</span>
+              </div>
+              <div class="clinic-tabs">
+                <span class="is-on"><svg class="icon"><use href="#i-layers"></use></svg></span>
+                <svg class="icon"><use href="#i-calendar"></use></svg>
+                <svg class="icon"><use href="#i-heart"></use></svg>
+                <svg class="icon"><use href="#i-user"></use></svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-card--new" aria-hidden="true">
+            <span class="float-icon"><svg class="icon"><use href="#i-calendar"></use></svg></span>
+            <div><strong>حجز جديد</strong><small>الخميس · ٥:٣٠ م</small></div>
+            <span class="float-tick"><svg class="icon"><use href="#i-check"></use></svg></span>
+          </div>
+          <div class="float-card float-card--growth" aria-hidden="true">
+            <div class="float-card-head"><span>حملة الإطلاق</span><svg class="icon"><use href="#i-growth"></use></svg></div>
+            <svg class="sparkline" viewBox="0 0 160 42" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M2 36 32 29 56 32 82 18 108 22 132 8 158 3" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="158" cy="3" r="4" fill="currentColor"/>
+            </svg>
+            <div class="float-card-foot"><span>وعي واهتمام</span><span class="trend-pill">↗</span></div>
+          </div>
+          <span class="mock-label" aria-hidden="true">نموذج توضيحي / 01</span>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#services" aria-label="انزل للخدمات"><span></span></a>
+    </section>
+
+    <!-- ========================================================= RIBBON -->
+    <div class="ribbon" aria-label="خدماتنا: تطوير تطبيقات، تطبيقات ويب، تسويق رقمي، هوية بصرية، أتمتة، نمو">
+      <div class="ribbon-track">
+        <span>تطبيقات موبايل</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span>تسويق رقمي</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span>تطبيقات ويب</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span>هوية بصرية</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span>أتمتة الأعمال</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span>نمو مستمر</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span aria-hidden="true">تطبيقات موبايل</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span aria-hidden="true">تسويق رقمي</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span aria-hidden="true">تطبيقات ويب</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span aria-hidden="true">هوية بصرية</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span aria-hidden="true">أتمتة الأعمال</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+        <span aria-hidden="true">نمو مستمر</span><svg aria-hidden="true"><use href="#i-spark"></use></svg>
+      </div>
+    </div>
+
+    <!-- ========================================================= SERVICES -->
+    <section class="section section-light services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">01</span> الخدمات</p>
+            <h2 id="services-title">كل اللي محتاجه عشان<br>تطلع <em>للنور.</em></h2>
+          </div>
+          <p class="section-aside">من أول فكرة على ورقة، لحد منتج بيشتغل وحملة بتجيب عملاء. بنغطّي الرحلة كلها — أو الجزء اللي محتاجه بالظبط.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card service-card--accent" data-reveal>
+            <div class="service-card-top">
+              <span class="service-num">01</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+            </div>
+            <div>
+              <h3>تطبيقات الجوال</h3>
+              <p>تجربة سلسة من أول لمسة. بنصمّم ونطوّر تطبيقات iOS وAndroid، من الـWireframe لحد النشر على المتاجر.</p>
+            </div>
+            <div class="service-tags"><span>iOS</span><span>Android</span><span>Flutter</span><span>React Native</span></div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card-top">
+              <span class="service-num">02</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span>
+            </div>
+            <div>
+              <h3>تطبيقات الويب ولوحات التحكم</h3>
+              <p>أنظمة حجز، متاجر إلكترونية، وبوابات عملاء. سريعة، آمنة، وسهلة الإدارة من غير وجع دماغ.</p>
+            </div>
+            <div class="service-tags"><span>Web Apps</span><span>PWA</span><span>Dashboards</span></div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card-top">
+              <span class="service-num">03</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-megaphone"></use></svg></span>
+            </div>
+            <div>
+              <h3>التسويق الرقمي</h3>
+              <p>خطة إعلانية على مقاس هدفك، وإبداع بيوقف السكرول. Meta وGoogle وTikTok، وتحسين مستمر على كل جنيه.</p>
+            </div>
+            <div class="service-tags"><span>Meta Ads</span><span>Google</span><span>TikTok</span><span>Content</span></div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card-top">
+              <span class="service-num">04</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-palette"></use></svg></span>
+            </div>
+            <div>
+              <h3>الهوية والمحتوى</h3>
+              <p>لوجو، ألوان، خطوط، ونبرة صوت. وهوية بصرية متكاملة بتخلّي علامتك تبان واضحة ومميزة في أي مكان.</p>
+            </div>
+            <div class="service-tags"><span>Branding</span><span>UI Design</span><span>Copy</span></div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card-top">
+              <span class="service-num">05</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
+            </div>
+            <div>
+              <h3>الأتمتة والذكاء الاصطناعي</h3>
+              <p>خلّي المهام المتكررة تخلص لوحدها. بنربط أدواتك ورسائلك وبياناتك في نظام واحد بيشتغل من غير تدخّل يومي.</p>
+            </div>
+            <div class="service-tags"><span>WhatsApp</span><span>CRM</span><span>AI</span><span>Workflows</span></div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-card-top">
+              <span class="service-num">06</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-growth"></use></svg></span>
+            </div>
+            <div>
+              <h3>النمو المستمر</h3>
+              <p>الإطلاق مش آخر المشوار. بنتابع الأرقام، نفهم سلوك المستخدمين، ونحسّن المنتج والحملات أول بأول.</p>
+            </div>
+            <div class="service-tags"><span>Analytics</span><span>CRO</span><span>Retention</span></div>
+          </article>
+        </div>
+
+        <div class="services-footnote">
+          <span class="footnote-mark"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg></span>
+          <p>مش متأكد تبدأ منين؟ <button class="text-link" type="button" data-open-brief data-preset="غير متأكد">احكيلنا الفكرة وهنساعدك نحدد الخطوة الأولى.</button></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= WORK -->
+    <section class="section section-dark work" id="work" aria-labelledby="work-title">
+      <div class="work-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--work">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-index">02</span> من شغلنا</p>
+            <h2 id="work-title">شوف الفكرة<br>وهي <em>شغّالة.</em></h2>
+          </div>
+          <p class="section-aside">من قوالب التطبيقات اللي بنيناها: تجربة عيادة كاملة بتخلّي الحجز أسهل، وفكرة متجر بتخلّي الشراء أسرع. نماذج حقيقية قابلة للتخصيص بهوية مشروعك.</p>
+        </div>
+
+        <div class="work-grid">
+          <a class="work-card work-card--clinic" href="demos/clinic/" data-reveal>
+            <div class="work-preview" aria-hidden="true">
+              <span class="work-tag">تجربة تفاعلية</span>
+              <div class="mini-clinic">
+                <div class="mini-clinic-bar"><span></span><span></span><span></span><i>عيادتي</i></div>
+                <div class="mini-clinic-body">
+                  <div class="mini-clinic-greet"><span>صباح الخير، أحمد</span><strong>موعدك الجاي</strong></div>
+                  <div class="mini-clinic-appointment">
+                    <div class="mini-avatar">م</div>
+                    <div><strong>د. مريم حسن</strong><small>تقويم أسنان · الخميس ٥:٣٠ م</small></div>
+                    <span>مؤكد</span>
+                  </div>
+                  <div class="mini-clinic-days">
+                    <div><small>السبت</small><b>21</b></div>
+                    <div class="on"><small>الأحد</small><b>22</b></div>
+                    <div><small>الاتنين</small><b>23</b></div>
+                    <div><small>الثلاثاء</small><b>24</b></div>
+                    <div><small>الأربع</small><b>25</b></div>
+                  </div>
+                  <div class="mini-clinic-services">
+                    <div><span><svg class="icon"><use href="#i-spark"></use></svg></span><b>كشف وتشخيص</b><small>٢٥٠ ج</small></div>
+                    <div><span><svg class="icon"><use href="#i-heart"></use></svg></span><b>تنظيف وتلميع</b><small>٦٠٠ ج</small></div>
+                  </div>
+                </div>
+              </div>
+              <div class="work-float-badge"><svg class="icon"><use href="#i-check"></use></svg><span>جاهز للحجز</span></div>
+            </div>
+            <div class="work-content">
+              <div class="work-meta"><span>قالب تطبيق</span><span>صحة</span><span>PWA</span></div>
+              <h3>عيادتي — حجز من غير تعقيد</h3>
+              <p>من اختيار الخدمة والسعر، للموعد والتأكيد. تجربة واحدة بسيطة للمريض، وشكل يفتح النفس للعيادة.</p>
+              <span class="work-link">افتح الديمو التفاعلي <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+            </div>
+          </a>
+
+          <article class="work-card work-card--store" data-reveal>
+            <div class="work-preview" aria-hidden="true">
+              <span class="work-tag work-tag--light">قالب قابل للتخصيص</span>
+              <div class="mini-store">
+                <div class="mini-store-head"><strong dir="ltr">rkon.</strong><span><svg class="icon"><use href="#i-heart"></use></svg></span></div>
+                <div class="mini-store-hero">
+                  <span>تشكيلة الصيف</span>
+                  <strong>بسيطة…<br>بس ملفتة.</strong>
+                  <i>تسوّق الآن</i>
+                </div>
+                <div class="mini-store-products">
+                  <div><span class="p1"></span><b>هودي أوفرسايز</b><small>٤٩٩ ج</small></div>
+                  <div><span class="p2"></span><b>كاب أساسي</b><small>٢٤٩ ج</small></div>
+                </div>
+              </div>
+              <div class="work-float-badge work-float-badge--light"><svg class="icon"><use href="#i-bolt"></use></svg><span>شراء في ٣ خطوات</span></div>
+            </div>
+            <div class="work-content">
+              <div class="work-meta"><span>قالب متجر</span><span>إلكتروني</span><span>تجربة شراء</span></div>
+              <h3>ركن — متجر بيبيع من أول زيارة</h3>
+              <p>واجهة هادئة، أقسام واضحة، وصفحة منتج بتجاوب على كل سؤال. الشكل والبساطة في مكانهم الصح.</p>
+              <button class="work-link work-link--button" type="button" data-open-brief data-preset="قالب متجر">عايز قالب زي ده؟ <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <p class="work-note"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> كل قالب بنسلّمه بهوية مشروعك وبياناته، مع تدريب على الاستخدام.</p>
+      </div>
+    </section>
+
+    <!-- ========================================================== PROCESS -->
+    <section class="section section-light process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">03</span> طريقة الشغل</p>
+            <h2 id="process-title">من «عندي فكرة»<br>لـ «تم <em>الإطلاق».</em></h2>
+          </div>
+          <p class="section-aside">مفيش صندوق أسود. كل مرحلة ليها مخرج واضح، وبتشارك معانا في القرارات من أول يوم لآخر يوم.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <div class="step-top"><span class="step-num">01</span><span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg></span></div>
+            <span class="step-kicker">نسمع ونفهم</span>
+            <h3>الاكتشاف</h3>
+            <p>جلسة قصيرة نحدّد فيها الجمهور، المشكلة، الهدف، ومؤشرات النجاح. بنسمع أكتر ما بنتكلم.</p>
+            <span class="step-output">المخرج: نطاق عمل واضح</span>
+          </li>
+          <li class="step" data-reveal>
+            <div class="step-top"><span class="step-num">02</span><span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg></span></div>
+            <span class="step-kicker">نرسم ونخطّط</span>
+            <h3>التصميم</h3>
+            <p>رحلة المستخدم، الـWireframes، والهوية البصرية. بنجرّب شكل الفكرة قبل ما نكتب سطر كود.</p>
+            <span class="step-output">المخرج: نموذج تفاعلي</span>
+          </li>
+          <li class="step" data-reveal>
+            <div class="step-top"><span class="step-num">03</span><span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></span></div>
+            <span class="step-kicker">نبني ونجرّب</span>
+            <h3>التطوير</h3>
+            <p>نبني على مراحل، بنسلّمك نسخة تجريبية تقدر تفتحها من موبايلك، ونعدّل معاك قبل الإطلاق.</p>
+            <span class="step-output">المخرج: منتج جاهز للاختبار</span>
+          </li>
+          <li class="step" data-reveal>
+            <div class="step-top"><span class="step-num">04</span><span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-rocket"></use></svg></span></div>
+            <span class="step-kicker">نطلق وننمّي</span>
+            <h3>الإطلاق والنمو</h3>
+            <p>نرفع المنتج، نفعّل الحملات، نراقب الأرقام، ونحسّن اللي محتاج تحسين. بنكمل بعد الإطلاق.</p>
+            <span class="step-output">المخرج: خطة نمو مستمرة</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================== WHY -->
+    <section class="section section-dark why" id="why" aria-labelledby="why-title">
+      <div class="container why-inner">
+        <div class="why-intro">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-index">04</span> ليه Progress؟</p>
+          <h2 id="why-title">مش مجرد مورد…<br>إحنا الجزء اللي <em>بيفكر معاك.</em></h2>
+          <p>لأن الفكرة الحلوة محتاجة حد يشوفها من كل الزوايا: المنتج، العميل، والشكل. إحنا بنجمعهم في مكان واحد.</p>
+          <div class="why-quote">
+            <svg class="quote-mark" aria-hidden="true" viewBox="0 0 48 36"><path d="M0 36V22C0 9 7 2 20 0v8c-6 1-9 5-9 10h9v18H0Zm28 0V22C28 9 35 2 48 0v8c-6 1-9 5-9 10h9v18H28Z" fill="currentColor"/></svg>
+            <p>الكود ملكك. الداتا ملكك.<br>القرار في الآخر قرارك.</p>
+          </div>
+        </div>
+
+        <div class="why-list">
+          <article class="why-item" data-reveal>
+            <span class="why-num">01</span>
+            <div>
+              <h3>فريق متكامل من البداية للنهاية</h3>
+              <p>استراتيجي، مصمم، مبرمج، ومسوّق تحت سقف واحد. مفيش رسايل ضايعة بين أطراف كتير، ولا مسؤولية بتتوه.</p>
+            </div>
+          </article>
+          <article class="why-item" data-reveal>
+            <span class="why-num">02</span>
+            <div>
+              <h3>قرارات على الداتا، مش على الحدس</h3>
+              <p>بنقيس اللي بيحصل: من أول تفاعل لحد آخر خطوة. وبعدين نحسّن على أساس الأرقام، مش على أساس التخمين.</p>
+            </div>
+          </article>
+          <article class="why-item" data-reveal>
+            <span class="why-num">03</span>
+            <div>
+              <h3>كلام واضح وتسليمات أوضح</h3>
+              <p>مفيش مصطلحات معقدة ولا مفاجآت. بتعرف إحنا فين، وإيه الجاي، وإمتى. وكل مرحلة ليها مخرج ملموس.</p>
+            </div>
+          </article>
+          <article class="why-item" data-reveal>
+            <span class="why-num">04</span>
+            <div>
+              <h3>ملكيتك كاملة… من أول يوم</h3>
+              <p>بعد اكتمال المشروع، الكود والملفات والحسابات كلها ليك. مفيش احتكار، ومفيش ارتباط بإحنا غصب عنك.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= PACKAGES -->
+    <section class="section section-light packages" id="packages" aria-labelledby="packages-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-index">05</span> طرق التعاون</p>
+            <h2 id="packages-title">نبدأ من المكان<br>اللي <em>يناسبك.</em></h2>
+          </div>
+          <p class="section-aside">مش كل مشروع بيبدأ بنفس الحجم. اختار نقطة البداية، وإحنا هنظبط النطاق والميزانية مع بعض.</p>
+        </div>
+
+        <div class="package-grid">
+          <article class="package-card" data-reveal>
+            <div class="package-head">
+              <span class="package-name">خطوة أولى</span>
+              <span class="package-for">للأفكار اللي عايزة تظهر بسرعة</span>
+            </div>
+            <h3>هوية + لاندنج + إطلاق</h3>
+            <p>بداية خفيفة وذكية: شكل مميز، صفحة بتشرح فكرتك، وحملة أولى تجيب أول عملاء.</p>
+            <ul class="package-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> هوية بصرية أساسية</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Landing Page متجاوبة</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> حملة إعلانية أولى</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> قياس النتائج والتقرير</li>
+            </ul>
+            <div class="package-foot">
+              <span>مناسب لبداية مشروع أو إطلاق منتج جديد</span>
+              <button class="link-button" type="button" data-open-brief data-preset="خطوة أولى — هوية وإطلاق">نبدأ صغير؟ <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </article>
+
+          <article class="package-card package-card--featured" data-reveal>
+            <span class="package-ribbon">المتكاملة</span>
+            <div class="package-head">
+              <span class="package-name">المنتج</span>
+              <span class="package-for">لتطبيق كامل من الصفر للإطلاق</span>
+            </div>
+            <h3>تصميم + تطوير + إطلاق</h3>
+            <p>رحلة كاملة لتطبيق جوال أو ويب: نخطط، نصمّم، نبني، نختبر، وننشر. وتبقى مالك كل حاجة.</p>
+            <ul class="package-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> استراتيجية ونطاق عمل</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> UX/UI وتصميم متكامل</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> تطوير واختبار وضبط جودة</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> النشر + دعم بعد الإطلاق</li>
+            </ul>
+            <div class="package-foot">
+              <span>مناسب للشركات الناشئة والأعمال اللي عايزة تكبر</span>
+              <button class="link-button" type="button" data-open-brief data-preset="المنتج — تطبيق متكامل">اطلب عرض سعر <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </article>
+
+          <article class="package-card" data-reveal>
+            <div class="package-head">
+              <span class="package-name">شريك نمو</span>
+              <span class="package-for">للي عنده منتج وعايز يكبّر</span>
+            </div>
+            <h3>تسويق + تحسين + تطوير مستمر</h3>
+            <p>فريق نمو شغال معاك كل شهر: حملات، محتوى، تحسين تجربة العميل، وقرارات مبنية على أرقام حقيقية.</p>
+            <ul class="package-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> إدارة حملات إعلانية</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> محتوى وتسويق إبداعي</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> تحسين معدلات التحويل</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> تقرير شهري وخطة قادمة</li>
+            </ul>
+            <div class="package-foot">
+              <span>مناسب للمنتجات اللي عندها عملاء وعايزة تنمو</span>
+              <button class="link-button" type="button" data-open-brief data-preset="شريك نمو — تسويق مستمر">نتكلم عن النمو <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            </div>
+          </article>
+        </div>
+        <p class="packages-note">مش عارف الأنسب لإيه؟ <button class="text-link" type="button" data-open-brief>قولنا هدفك وإحنا نقترح عليك.</button></p>
+      </div>
+    </section>
+
+    <!-- ============================================================== FAQ -->
+    <section class="section section-dark faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-inner">
+        <div class="faq-intro">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-index">06</span> أسئلة شائعة</p>
+          <h2 id="faq-title">عندك سؤال؟<br><em>إحنا سامعينك.</em></h2>
+          <p>جمعنا أكتر الأسئلة اللي بتوصلنا. لو سؤالك مش هنا، ابعتلنا وهنجاوبه بصراحة.</p>
+          <button class="btn btn-outline-light" type="button" data-open-brief>اسأل سؤالك</button>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" name="faq" open>
+            <summary><span>إيه الفرق بين تطبيق الجوال وتطبيق الويب؟</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>تطبيق الجوال بيتثبت على التليفون وبيوصل لخدمات الجهاز زي الكاميرا والإشعارات، ومناسب للتجارب اللي العميل بيستخدمها كتير. تطبيق الويب بيفتح من المتصفح فورًا ومن غير تحميل، ومناسب للأنظمة والحجوزات والمتاجر. ممكن كمان نعمل PWA يجمع أحسن الاتنين. إحنا بنساعدك تختار الأنسب لهدفك وميزانيتك.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary><span>المشروع بياخد وقت قد إيه؟</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>الـLanding Page أو الهوية ممكن تخلص في أسابيع قليلة، بينما التطبيق الكامل بياخد عادةً من ٦ لـ ١٠ أسابيع حسب حجم الميزات. بنحدد جدول زمني واقعي في بداية المشروع، وبنسلّم على مراحل عشان تشوف التقدم أول بأول.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary><span>هل الكود والملفات بتبقى ملكي؟</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>أيوه. بعد اكتمال المشروع بنسلّمك الكود والملفات والتصميمات وحسابات النشر الخاصة بالمشروع. تقدر تكمّل مع أي فريق، أو تفضل معانا — الاختيار اختيارك.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary><span>هل ممكن أبدأ بتسويق من غير تطبيق؟</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>طبعًا. لو عندك منتج أو خدمة جاهزة، ممكن نبدأ بحملة إعلانية أو Landing Page بسيطة نجيب بيها عملاء، وبعدها نبني التطبيق على أساس احتياج حقيقي ظهر من السوق. ده غالبًا أوفر وأذكى.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary><span>هل شغالين مع عملاء بره مصر؟</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>أيوه، إحنا بنشتغل أونلاين مع عملاء في أي مكان. التواصل والمتابعة بيتمّوا عن بُعد، وبنظبط مواعيد الاجتماعات بما يناسب فريقك. اللغة الأساسية للشغل هي العربية، وبنشتغل كمان بالإنجليزية.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary><span>وبعد الإطلاق؟ بتعملوا إيه؟</span><span class="faq-plus" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>بنسلّمك المنتج شغال، ومعاه فترة دعم للإصلاحات البسيطة والتأكد إن كل حاجة مستقرة. وبعدها اختيارك: تكمل معانا في باقة نمو شهرية، أو تطلب تطويرات محددة كل فترة. مفيش إلزام.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================== CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="contact-grid" aria-hidden="true"></div>
+      <div class="container contact-inner">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> جاهز نبدأ؟</p>
+        <h2 id="contact-title">فكرتك تستاهل<br><span>خطوة أولى صح.</span></h2>
+        <p>احكِ لنا في ٣ خطوات سريعة. إحنا بنسمع الأول، وبعدها نقترح عليك أنسب طريق — من غير التزام.</p>
+        <button class="btn btn-dark btn-large" type="button" data-open-brief>
+          ابدأ مشروعك دلوقتي
+          <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </button>
+        <span class="contact-small">٣ خطوات بس · أقل من دقيقة</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="Progress — الرئيسية">
+            <svg class="brand-mark" viewBox="30 30 506 580" aria-hidden="true"><use href="assets/img/logo-mark.svg#mark"></use></svg>
+            <span class="brand-copy">
+              <span class="brand-name" dir="ltr">Progress</span>
+              <span class="brand-tag" dir="ltr">APP DEVELOPMENT &amp; MARKETING</span>
+            </span>
+          </a>
+          <p>بنحوّل الأفكار لتطبيقات، والتطبيقات لنمو.<br>من الفكرة… لتطبيق يشتغل.</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-title">اكتشف</span>
+          <a href="#services">الخدمات</a>
+          <a href="#work">أعمالنا</a>
+          <a href="#process">طريقة الشغل</a>
+          <a href="#packages">الباقات</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-title">قرارات</span>
+          <a href="#why">ليه Progress؟</a>
+          <a href="#faq">أسئلة شائعة</a>
+          <button type="button" data-open-brief>ابدأ مشروعك</button>
+          <a href="demos/clinic/">ديمو تطبيق العيادة</a>
+        </div>
+        <div class="footer-col footer-col--cta">
+          <span class="footer-title">عندك فكرة؟</span>
+          <p>خلّينا نسمعها. أول خطوة بسيطة، والباقي علينا.</p>
+          <button class="link-button link-button--light" type="button" data-open-brief>احكِ لنا فكرتك <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Progress. كل الحقوق محفوظة.</span>
+        <span class="footer-made">اتعمل بحب في مصر <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="العودة لأعلى الصفحة">
+    <svg class="icon" aria-hidden="true"><use href="#i-down"></use></svg>
+  </button>
+
+  <!-- ==================================================== PROJECT BRIEF -->
+  <dialog class="brief-dialog" id="brief-dialog" aria-labelledby="brief-title">
+    <div class="brief-shell">
+      <div class="brief-side">
+        <a class="brand brand--dialog" href="#home" aria-label="Progress">
+          <svg class="brand-mark" viewBox="30 30 506 580" aria-hidden="true"><use href="assets/img/logo-mark.svg#mark"></use></svg>
+          <span class="brand-name" dir="ltr">Progress</span>
+        </a>
+        <div class="brief-side-copy">
+          <span class="brief-side-kicker">لنبدأ من هنا</span>
+          <h3>خطوة صغيرة…<br>لفكرة كبيرة.</h3>
+          <p>جاوب على ٣ أسئلة بسيطة، وإحنا نرجعلك بأسئلة أذكى واقتراح أوضح.</p>
+        </div>
+        <div class="brief-side-art" aria-hidden="true">
+          <span class="brief-side-ring"></span>
+          <span class="brief-side-arrow"><svg class="icon"><use href="#i-growth"></use></svg></span>
+        </div>
+        <span class="brief-side-foot">Private &amp; simple · ٣ خطوات</span>
+      </div>
+
+      <div class="brief-main">
+        <button class="dialog-close" type="button" aria-label="إغلاق النموذج" data-close-brief>
+          <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+
+        <form class="brief-form" id="brief-form" novalidate data-endpoint="https://formsubmit.co/ajax/9c168c33fe6d48ab4a0d76fd2f5d5ac9">
+          <div class="brief-progress-wrap">
+            <span class="brief-step-label" id="brief-step-label">الخطوة ١ من ٣</span>
+            <div class="brief-progress" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+
+          <div class="brief-heading">
+            <h2 id="brief-title">خلّينا نعرف فكرتك.</h2>
+            <p>اختار الأقرب ليك، وكمّل. مش هياخد أكتر من دقيقة.</p>
+          </div>
+
+          <fieldset class="brief-step" data-step="1">
+            <legend>نوع المشروع</legend>
+            <div class="choice-grid">
+              <label class="choice">
+                <input type="radio" name="projectType" value="تطبيق جوال">
+                <span class="choice-inner"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><b>تطبيق جوال</b><small>iOS أو Android</small></span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="projectType" value="تطبيق ويب">
+                <span class="choice-inner"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg><b>تطبيق ويب</b><small>أو لوحة تحكم</small></span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="projectType" value="تسويق رقمي">
+                <span class="choice-inner"><svg class="icon" aria-hidden="true"><use href="#i-megaphone"></use></svg><b>تسويق رقمي</b><small>حملات ونمو</small></span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="projectType" value="هوية ومحتوى">
+                <span class="choice-inner"><svg class="icon" aria-hidden="true"><use href="#i-palette"></use></svg><b>هوية ومحتوى</b><small>لوجو وشكل مميز</small></span>
+              </label>
+              <label class="choice choice--wide">
+                <input type="radio" name="projectType" value="مش متأكد">
+                <span class="choice-inner"><svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg><b>مش متأكد لسه</b><small>قولنا الهدف وإحنا نساعدك تختار</small></span>
+              </label>
+            </div>
+            <p class="brief-error" data-error-for="projectType" role="alert"></p>
+          </fieldset>
+
+          <fieldset class="brief-step" data-step="2" hidden>
+            <legend>احكيلنا أكتر عن الفكرة</legend>
+            <label class="field">
+              <span>إيه اللي في بالك؟ <i>ممكن سطرين بس</i></span>
+              <textarea name="idea" rows="4" placeholder="مثال: عايز تطبيق حجز لصالون، العميل يختار الخدمة والوقت، وإحنا نبعتله تذكير…" required></textarea>
+            </label>
+            <p class="brief-error" data-error-for="idea" role="alert"></p>
+            <div class="field-row">
+              <label class="field">
+                <span>الميزانية التقديرية <i>اختياري</i></span>
+                <select name="budget">
+                  <option value="">اختار من القائمة</option>
+                  <option>لسه بنفكر</option>
+                  <option>أقل من ٢٥ ألف جنيه</option>
+                  <option>٢٥ – ٦٠ ألف جنيه</option>
+                  <option>٦٠ – ١٥٠ ألف جنيه</option>
+                  <option>أكتر من ١٥٠ ألف جنيه</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>مستعجل تبدأ؟</span>
+                <select name="timeline">
+                  <option value="">اختار</option>
+                  <option>في أسرع وقت</option>
+                  <option>خلال شهر</option>
+                  <option>خلال ٣ شهور</option>
+                  <option>بنخطّط دلوقتي</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="brief-step" data-step="3" hidden>
+            <legend>نسيبها على بعض إزاي؟</legend>
+            <div class="field-row">
+              <label class="field">
+                <span>اسمك</span>
+                <input type="text" name="name" autocomplete="name" placeholder="اكتب اسمك" required>
+              </label>
+              <label class="field">
+                <span>الإيميل</span>
+                <input type="email" name="email" autocomplete="email" dir="ltr" placeholder="you@example.com" required>
+              </label>
+            </div>
+            <div class="field-row">
+              <label class="field">
+                <span>رقم الواتساب <i>اختياري</i></span>
+                <input type="tel" name="phone" autocomplete="tel" dir="ltr" placeholder="+20 1XX XXX XXXX">
+              </label>
+              <label class="field">
+                <span>اسم الشركة أو المشروع <i>اختياري</i></span>
+                <input type="text" name="company" autocomplete="organization" placeholder="مثال: عيادتي">
+              </label>
+            </div>
+            <p class="brief-error" data-error-for="name" role="alert"></p>
+            <p class="brief-error" data-error-for="email" role="alert"></p>
+            <label class="consent">
+              <input type="checkbox" name="consent" required>
+              <span>موافق إننا نستخدم بياناتك للتواصل معاك بخصوص المشروع فقط.</span>
+            </label>
+            <p class="brief-error" data-error-for="consent" role="alert"></p>
+          </fieldset>
+
+          <div class="brief-actions">
+            <button class="btn btn-quiet" type="button" data-brief-prev hidden>السابق</button>
+            <button class="btn btn-primary" type="button" data-brief-next>التالي <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+            <button class="btn btn-primary" type="submit" hidden>ابعت الفكرة <svg class="icon icon-flip" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          </div>
+          <p class="brief-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="brief-success" hidden>
+          <span class="success-mark"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
+          <p class="eyebrow"><span class="eyebrow-index">تم</span> وصلتنا</p>
+          <h2>فكرتك في أمان.<br>وهنرجعلك قريب.</h2>
+          <p id="brief-success-copy">شكرًا إنك شاركتنا الفكرة. هنراجع التفاصيل ونرجعلك بأسئلة أوضح أو اقتراح للخطوة الجاية.</p>
+          <div class="brief-success-actions">
+            <button class="btn btn-primary" type="button" data-close-brief>تمام، أقفل</button>
+            <button class="link-button" type="button" id="copy-brief-summary"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg> انسخ ملخص الفكرة</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript-note">الموقع محتاج JavaScript عشان نموذج بدء المشروع والحركات البسيطة يشتغلوا. فعّل JavaScript وجرّب تاني.</div>
+  </noscript>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
